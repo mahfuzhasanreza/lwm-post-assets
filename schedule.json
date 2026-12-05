@@ -1,0 +1,212 @@
+{
+  "timezone": "Asia/Dhaka",
+  "platforms": [
+    "facebook_page",
+    "instagram",
+    "linkedin_company"
+  ],
+  "posts": [
+    {
+      "id": "oop-01",
+      "date": "2026-12-07",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-01-oop-intro.jpg",
+          "alt": "OOP আসলে কী? Object-Oriented Programming-এর সহজ পরিচিতি, Car উদাহরণসহ"
+        }
+      ],
+      "caption": "OOP শুনলেই অনেকের ভয় লাগে, কিন্তু আসল আইডিয়াটা খুব সহজ। 🙂\n\nObject-Oriented Programming মানে কোডকে বাস্তব জগতের জিনিসের (Object) মতো করে সাজানো। যেমন একটা Car-এর আছে color, speed (ডেটা) আর start(), brake() (কাজ)।\n\nকেন শিখবেন?\n✅ বড় প্রজেক্ট গুছিয়ে লেখা যায়\n✅ একই কোড বারবার লিখতে হয় না\n✅ প্রায় সব প্রোগ্রামিং ইন্টারভিউতে OOP প্রশ্ন আসে\n\nএই সপ্তাহজুড়ে প্রতিদিন দুটো পোস্টে পুরো OOP সহজ বাংলায় ভেঙে বলব। আপনার OOP নিয়ে সবচেয়ে বড় কনফিউশন কী? কমেন্টে লিখুন। 👇\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-02",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-02-class-vs-object.jpg",
+          "alt": "Class বনাম Object: Class নকশা, Object আসল জিনিস, Student class-এর Java কোড"
+        }
+      ],
+      "caption": "Class আর Object — OOP-এর একদম প্রথম ধাপ। 🏠\n\nClass হলো নকশা, Object হলো সেই নকশা দিয়ে বানানো আসল জিনিস।\n\nএকটা বাড়ির নকশা দিয়ে অনেকগুলো বাড়ি বানানো যায়, প্রতিটার রং আর ঠিকানা আলাদা। ঠিক তেমনি একটা Student class দিয়ে s1, s2 — অনেকগুলো Student object বানানো যায়।\n\nমনে রাখুন: new দিয়ে Object বানালেই তার জন্য মেমোরি বরাদ্দ হয়।\n\nনিজের মতো একটা উদাহরণ দিন তো — কোনটা Class আর কোনটা Object? কমেন্টে লিখুন। 👇\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-03",
+      "date": "2026-12-08",
+      "time": "14:00",
+      "type": "carousel",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-1.jpg",
+          "alt": "OOP-এর ৪টি স্তম্ভ: Encapsulation, Abstraction, Inheritance, Polymorphism"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-2.jpg",
+          "alt": "Encapsulation: private balance আর deposit মেথডের Java কোড"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-3.jpg",
+          "alt": "Abstraction: Payment interface-এর Java কোড"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-4.jpg",
+          "alt": "Inheritance: Dog extends Animal-এর Java কোড"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-5.jpg",
+          "alt": "Polymorphism: Animal a = new Dog() উদাহরণ"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-03-pillars-6.jpg",
+          "alt": "OOP-এর ৪টি স্তম্ভের এক লাইনের রিভিশন শিট"
+        }
+      ],
+      "caption": "OOP-এর ৪টি স্তম্ভ — এক পোস্টে, সহজ বাংলায়। 📚\n\n১. Encapsulation — ডেটা লুকিয়ে রাখা\n২. Abstraction — শুধু দরকারি অংশ দেখানো\n৩. Inheritance — কোড উত্তরাধিকারে পাওয়া\n৪. Polymorphism — এক নাম, অনেক রূপ\n\nপ্রতিটা ছবিতে বাস্তব উদাহরণ আর ছোট Java কোড আছে। শেষ ছবিটা এক লাইনের রিভিশন শিট।\n\n🔖 পরীক্ষা বা ইন্টারভিউর আগে কাজে লাগবে — সেভ করে রাখুন।\n💬 কোনটা সবচেয়ে কনফিউজিং লাগে? কমেন্টে লিখুন।\n\n#LearnWithMahfuz #OOP #Java #Programming #InterviewPrep #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-04",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-04-quiz1.jpg",
+          "alt": "কোড কুইজ ১: Animal reference-এ Dog object, a.sound() এর output কী, চারটি অপশন"
+        }
+      ],
+      "caption": "🧠 কোড কুইজ #১\n\nAnimal reference দিয়ে Dog object বানানো হয়েছে। এখন a.sound() কল করলে কী প্রিন্ট হবে?\n\nA) Animal sound\nB) Bark\nC) Compile Error\nD) Runtime Error\n\nশুধু অপশন না, কেন সেটাও এক লাইনে লিখুন। 👇\nসঠিক উত্তর আর ব্যাখ্যা আসছে কাল সন্ধ্যায়।\n\n#LearnWithMahfuz #OOP #Java #CodingQuiz #Polymorphism"
+    },
+    {
+      "id": "oop-05",
+      "date": "2026-12-09",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-05-encapsulation-why.jpg",
+          "alt": "Getter/Setter কেন লাগে: private balance, getBalance আর withdraw-এর Java কোড"
+        }
+      ],
+      "caption": "Getter/Setter লিখতে বিরক্ত লাগে? আগে জানুন কেন লাগে। 🔐\n\nvariable public রাখলে যে কেউ balance = -5000 বসিয়ে দিতে পারে। private রেখে মেথড দিয়ে অ্যাক্সেস দিলে নিয়ন্ত্রণ থাকে আপনার হাতে।\n\n✅ ভুল মান আটকানো যায় (validation)\n✅ চাইলে শুধু read-only রাখা যায় (শুধু getter)\n✅ ভেতরের কোড বদলালেও বাইরের কোড ভাঙে না\n\nএটাই Encapsulation-এর আসল কাজ।\n\nআপনার প্রজেক্টে কোথায় Encapsulation কাজে লেগেছে? কমেন্টে জানান। 👇\n\n#LearnWithMahfuz #OOP #Java #Encapsulation #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-06",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-06-quiz1-answer.jpg",
+          "alt": "কুইজ ১-এর উত্তর: B, Bark, Runtime Polymorphism-এর ব্যাখ্যা"
+        }
+      ],
+      "caption": "✅ কোড কুইজ #১-এর উত্তর: B) Bark\n\nReference টাইপ Animal হলেও Object আসলে Dog। Overridden মেথডের কোন ভার্সন চলবে, সেটা ঠিক হয় runtime-এ Object দেখে।\n\nমনে রাখার নিয়ম:\n🔹 কোন মেথড কল করা যাবে — ঠিক করে Reference টাইপ (compile time)\n🔹 কোন ভার্সন চলবে — ঠিক করে Object টাইপ (runtime)\n\nএর নাম Runtime Polymorphism বা Dynamic Method Dispatch।\n\nআপনি কি সঠিক বলেছিলেন? 😄\n\n#LearnWithMahfuz #OOP #Java #Polymorphism #CodingQuiz"
+    },
+    {
+      "id": "oop-07",
+      "date": "2026-12-10",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-07-inheritance-types.jpg",
+          "alt": "Java-তে Inheritance-এর ধরন: Single, Multilevel, Hierarchical, আর interface দিয়ে Multiple"
+        }
+      ],
+      "caption": "Java-তে Inheritance কত রকম? 🌳\n\n🔹 Single — A → B\n🔹 Multilevel — A → B → C\n🔹 Hierarchical — এক parent, অনেক child\n❌ Multiple — class দিয়ে সম্ভব না (Diamond problem)\n\nতাহলে Multiple Inheritance কীভাবে? Interface দিয়ে! একটা class একাধিক interface implement করতে পারে:\nclass Duck implements Flyable, Swimmable\n\n\"Java-তে Multiple Inheritance নেই কেন?\" — ইন্টারভিউর খুব কমন প্রশ্ন। সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #Inheritance #InterviewPrep"
+    },
+    {
+      "id": "oop-08",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-08-enc-vs-abs.jpg",
+          "alt": "Encapsulation বনাম Abstraction-এর তুলনা টেবিল"
+        }
+      ],
+      "caption": "🎯 ইন্টারভিউ প্রশ্ন: Encapsulation আর Abstraction-এর পার্থক্য কী?\n\nঅনেকে বলেন \"দুটোই তো লুকানো\" — এখানেই ভুলটা হয়।\n\n🔸 Encapsulation: ডেটা লুকিয়ে সুরক্ষিত রাখে (private + getter/setter)\n🔸 Abstraction: জটিলতা লুকিয়ে ব্যবহার সহজ করে (interface / abstract class)\n\nএক লাইনে মনে রাখুন:\nAbstraction ঠিক করে কী দেখাবে, Encapsulation ঠিক করে কীভাবে লুকাবে।\n\nআপনি ইন্টারভিউতে এই প্রশ্নের উত্তর কীভাবে দেন? 👇\n\n#LearnWithMahfuz #OOP #Java #InterviewPrep #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-09",
+      "date": "2026-12-11",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-09-overload-vs-override.jpg",
+          "alt": "Overloading বনাম Overriding-এর তুলনা টেবিল"
+        }
+      ],
+      "caption": "Overloading আর Overriding — নাম কাছাকাছি, কাজ একদম আলাদা। ⚖️\n\n🔹 Overloading: একই class-এ, নাম এক কিন্তু parameter আলাদা। Compile time-এ ঠিক হয়।\n🔹 Overriding: parent-child class-এ, নাম আর parameter হুবহু এক। Runtime-এ ঠিক হয়।\n\n⚠️ শুধু return type বদলালে Overloading হয় না — compile error।\n\nদুটোই Polymorphism-এর অংশ। টেবিলটা সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #Polymorphism #InterviewPrep"
+    },
+    {
+      "id": "oop-10",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-10-quiz2.jpg",
+          "alt": "কোড কুইজ ২: A, B, C class-এর constructor print, new C() এর output কী"
+        }
+      ],
+      "caption": "🧠 কোড কুইজ #২\n\nC extends B, B extends A — আর প্রতিটা constructor-এ একটা করে print। new C() চালালে Output কী হবে?\n\nA) C B A\nB) A B C\nC) C\nD) Compile Error\n\nউত্তর আর কারণ কমেন্টে লিখুন। 👇\nসঠিক উত্তর আসছে কাল সন্ধ্যায়।\n\n#LearnWithMahfuz #OOP #Java #CodingQuiz #Inheritance"
+    },
+    {
+      "id": "oop-11",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-11-abstract-vs-interface.jpg",
+          "alt": "Abstract Class বনাম Interface-এর তুলনা টেবিল"
+        }
+      ],
+      "caption": "Abstract Class নাকি Interface — কখন কোনটা? 🤔\n\n🔹 Abstract Class: abstract আর সাধারণ দুই রকম মেথড, যেকোনো variable, constructor আছে, কিন্তু একটাই extends করা যায়। \"is-a\" সম্পর্কের জন্য।\n🔹 Interface: মূলত abstract মেথড (Java 8+ এ default/static), শুধু constant, constructor নেই, কিন্তু অনেকগুলো implements করা যায়। \"can-do\" সক্ষমতার জন্য।\n\nউদাহরণ: Dog is-a Animal (abstract class), আর Dog can Swim (interface)।\n\nইন্টারভিউর প্রিয় প্রশ্ন — সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #InterviewPrep #বাংলায়_প্রোগ্রামিং"
+    },
+    {
+      "id": "oop-12",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-12-quiz2-answer.jpg",
+          "alt": "কুইজ ২-এর উত্তর: B, A B C, constructor parent থেকে child ক্রমে চলে"
+        }
+      ],
+      "caption": "✅ কোড কুইজ #২-এর উত্তর: B) A B C\n\nChild-এর constructor চলার আগে Java নিজে থেকেই parent-এর constructor কল করে — প্রতিটা constructor-এর শুরুতে কম্পাইলার একটা লুকানো super() বসিয়ে দেয়।\n\nতাই new C() → আগে A(), তারপর B(), শেষে C()।\n\nমনে রাখুন: Constructor চলে Parent → Child ক্রমে।\n\nকতজন সঠিক বলেছিলেন? 🙋\n\n#LearnWithMahfuz #OOP #Java #CodingQuiz #Inheritance"
+    },
+    {
+      "id": "oop-13",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-13-interview-10.jpg",
+          "alt": "OOP ইন্টারভিউর ১০টি কমন প্রশ্নের তালিকা"
+        }
+      ],
+      "caption": "OOP ইন্টারভিউর ১০টা কমন প্রশ্ন — ইন্টারভিউর আগে একবার মিলিয়ে নিন। 📋\n\nএর মধ্যে বেশিরভাগের উত্তর এই সপ্তাহের পোস্টগুলোতেই আছে। বাকিগুলো (this/super, static override, Composition) নিয়ে আলাদা পোস্ট চান?\n\nকোন প্রশ্নের উত্তর এখনো কনফিউজিং লাগে — নম্বর লিখে কমেন্ট করুন। 👇\n\n🔖 সেভ করুন, 🔁 যে বন্ধু ইন্টারভিউ দিচ্ছে তার সাথে শেয়ার করুন।\n\n#LearnWithMahfuz #OOP #Java #InterviewPrep #JobPreparation"
+    },
+    {
+      "id": "oop-14",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "type": "image",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-14-recap.jpg",
+          "alt": "OOP সপ্তাহের রিক্যাপ আর পরের সপ্তাহের টপিক ভোট"
+        }
+      ],
+      "caption": "OOP সপ্তাহ শেষ! 🎉\n\nএই সপ্তাহে যা কভার করলাম:\n✅ OOP কী, Class বনাম Object\n✅ ৪টি স্তম্ভ — উদাহরণ আর কোডসহ\n✅ Overloading বনাম Overriding\n✅ Abstract class বনাম Interface\n✅ ২টা কোড কুইজ আর ১০টা ইন্টারভিউ প্রশ্ন\n\nএবার আপনার পালা — পরের সপ্তাহে কোন টপিক চান?\n1️⃣ DBMS\n2️⃣ Data Structure\n3️⃣ JavaScript\n\nকমেন্টে নম্বর লিখে ভোট দিন। 👇\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
+    }
+  ]
+}

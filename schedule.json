@@ -141,7 +141,7 @@
           "alt": "Overloading বনাম Overriding-এর তুলনা টেবিল"
         }
       ],
-      "caption": "Overloading আর Overriding — নাম কাছাকাছি, কাজ একদম আলাদা। ⚖️\n\n🔹 Overloading: একই class-এ, নাম এক কিন্তু parameter আলাদা। Compile time-এ ঠিক হয়।\n🔹 Overriding: parent-child class-এ, নাম আর parameter হুবহু এক। Runtime-এ ঠিক হয়।\n\n⚠️ শুধু return type বদলালে Overloading হয় না — compile error।\n\nদুটোই Polymorphism-এর অংশ। টেবিলটা সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #Polymorphism #InterviewPrep"
+      "caption": "Overloading আর Overriding — নাম কাছাকাছি, কাজ একদম আলাদা। ⚖️\n\n🔹 Overloading: একই class-এ, নাম এক কিন্তু parameter আলাদা। Compile time-এ ঠিক হয়।\n🔹 Overriding: parent-child class-এ, নাম আর parameter হুবহু এক। Runtime-এ ঠিক হয়।\n\n⚠️ শুধু return type বদলালে Overloading হয় না — compile error।\n\nদুটোই Polymorphism-এর অংশ। টেবিলটা সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #Polymorphism #Programming"
     },
     {
       "id": "oop-10",
@@ -167,7 +167,7 @@
           "alt": "Abstract Class বনাম Interface-এর তুলনা টেবিল"
         }
       ],
-      "caption": "Abstract Class নাকি Interface — কখন কোনটা? 🤔\n\n🔹 Abstract Class: abstract আর সাধারণ দুই রকম মেথড, যেকোনো variable, constructor আছে, কিন্তু একটাই extends করা যায়। \"is-a\" সম্পর্কের জন্য।\n🔹 Interface: মূলত abstract মেথড (Java 8+ এ default/static), শুধু constant, constructor নেই, কিন্তু অনেকগুলো implements করা যায়। \"can-do\" সক্ষমতার জন্য।\n\nউদাহরণ: Dog is-a Animal (abstract class), আর Dog can Swim (interface)।\n\nইন্টারভিউর প্রিয় প্রশ্ন — সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #InterviewPrep #বাংলায়_প্রোগ্রামিং"
+      "caption": "Abstract Class নাকি Interface — কখন কোনটা? 🤔\n\n🔹 Abstract Class: abstract আর সাধারণ দুই রকম মেথড, যেকোনো variable, constructor আছে, কিন্তু একটাই extends করা যায়। \"is-a\" সম্পর্কের জন্য।\n🔹 Interface: মূলত abstract মেথড (Java 8+ এ default/static), শুধু constant, constructor নেই, কিন্তু অনেকগুলো implements করা যায়। \"can-do\" সক্ষমতার জন্য।\n\nউদাহরণ: Dog is-a Animal (abstract class), আর Dog can Swim (interface)।\n\nখুব কমন প্রশ্ন — সেভ করে রাখুন। 🔖\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
     },
     {
       "id": "oop-12",
@@ -190,10 +190,10 @@
       "images": [
         {
           "url": "https://raw.githubusercontent.com/mahfuzhasanreza/lwm-post-assets/main/oop-13-interview-10.jpg",
-          "alt": "OOP ইন্টারভিউর ১০টি কমন প্রশ্নের তালিকা"
+          "alt": "OOP-এর ১০টি কমন প্রশ্নের তালিকা"
         }
       ],
-      "caption": "OOP ইন্টারভিউর ১০টা কমন প্রশ্ন — ইন্টারভিউর আগে একবার মিলিয়ে নিন। 📋\n\nএর মধ্যে বেশিরভাগের উত্তর এই সপ্তাহের পোস্টগুলোতেই আছে। বাকিগুলো (this/super, static override, Composition) নিয়ে আলাদা পোস্ট চান?\n\nকোন প্রশ্নের উত্তর এখনো কনফিউজিং লাগে — নম্বর লিখে কমেন্ট করুন। 👇\n\n🔖 সেভ করুন, 🔁 যে বন্ধু ইন্টারভিউ দিচ্ছে তার সাথে শেয়ার করুন।\n\n#LearnWithMahfuz #OOP #Java #InterviewPrep #JobPreparation"
+      "caption": "OOP-এর ১০টা কমন প্রশ্ন — নিজেকে একবার যাচাই করে নিন। 📋\n\nএর মধ্যে বেশিরভাগের উত্তর এই সপ্তাহের পোস্টগুলোতেই আছে। বাকিগুলো (this/super, static override, Composition) নিয়ে আলাদা পোস্ট চান?\n\nকোন প্রশ্নের উত্তর এখনো কনফিউজিং লাগে — নম্বর লিখে কমেন্ট করুন। 👇\n\n🔖 সেভ করুন, 🔁 যে বন্ধু OOP শিখছে তার সাথে শেয়ার করুন।\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
     },
     {
       "id": "oop-14",
@@ -206,7 +206,7 @@
           "alt": "OOP সপ্তাহের রিক্যাপ আর পরের সপ্তাহের টপিক ভোট"
         }
       ],
-      "caption": "OOP সপ্তাহ শেষ! 🎉\n\nএই সপ্তাহে যা কভার করলাম:\n✅ OOP কী, Class বনাম Object\n✅ ৪টি স্তম্ভ — উদাহরণ আর কোডসহ\n✅ Overloading বনাম Overriding\n✅ Abstract class বনাম Interface\n✅ ২টা কোড কুইজ আর ১০টা ইন্টারভিউ প্রশ্ন\n\nএবার আপনার পালা — পরের সপ্তাহে কোন টপিক চান?\n1️⃣ DBMS\n2️⃣ Data Structure\n3️⃣ JavaScript\n\nকমেন্টে নম্বর লিখে ভোট দিন। 👇\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
+      "caption": "OOP সপ্তাহ শেষ! 🎉\n\nএই সপ্তাহে যা কভার করলাম:\n✅ OOP কী, Class বনাম Object\n✅ ৪টি স্তম্ভ — উদাহরণ আর কোডসহ\n✅ Overloading বনাম Overriding\n✅ Abstract class বনাম Interface\n✅ ২টা কোড কুইজ আর ১০টা কমন প্রশ্ন\n\nএবার আপনার পালা — পরের সপ্তাহে কোন টপিক চান?\n1️⃣ DBMS\n2️⃣ Data Structure\n3️⃣ JavaScript\n\nকমেন্টে নম্বর লিখে ভোট দিন। 👇\n\n#LearnWithMahfuz #OOP #Java #Programming #বাংলায়_প্রোগ্রামিং"
     }
   ]
 }
